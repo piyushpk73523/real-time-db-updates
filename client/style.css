@@ -1,0 +1,24 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+}
+
+.container {
+    width: 700px;
+    margin: 40px auto;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+h1 {
+    text-align: center;
+}
+
+li {
+    list-style: none;
+    margin: 10px 0;
+    padding: 10px;
+    background: #ececec;
+    border-radius: 5px;
+}
